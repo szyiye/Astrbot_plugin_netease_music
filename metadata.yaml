@@ -2,7 +2,7 @@ name: astrbot_plugin_netease_music
 display_name: 网易云音乐
 desc: 通过网易云音乐开放平台 API 调用搜索、歌单等能力。
 version: v1.0.0
-author: AstrBot
+author: szyiye
 repo: https://github.com/NetEase/ncm-cli
 config:
   AppID:
