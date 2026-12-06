@@ -1,6 +1,29 @@
-name: helloworld # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
-display_name: helloworld # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
-desc: AstrBot 插件示例。 # 插件简短描述
-version: v1.3.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: Soulter # 作者
-repo: https://github.com/Soulter/helloworld # 插件的仓库地址
+name: astrbot_plugin_netease_music
+display_name: 网易云音乐
+desc: 通过网易云音乐开放平台 API 调用搜索、歌单等能力。
+version: v1.0.0
+author: AstrBot
+repo: https://github.com/NetEase/ncm-cli
+config:
+  AppID:
+    type: string
+    description: 网易云音乐开放平台 AppID
+    required: true
+  PrivateKey:
+    type: string
+    description: 网易云音乐开放平台 PrivateKey（PEM，可粘贴单行内容）
+    required: true
+    secret: true
+  AppSecret:
+    type: string
+    description: 可选，网易云音乐开放平台 AppSecret；当前 RSA2 请求不直接使用
+    required: false
+    secret: true
+  PubKey:
+    type: string
+    description: 可选，网易云音乐开放平台公钥；用于本地校验密钥配对
+    required: false
+  BaseURL:
+    type: string
+    description: API 网关地址；通常无需修改
+    default: https://open-api.music.163.com
