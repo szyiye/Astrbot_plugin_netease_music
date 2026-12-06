@@ -27,3 +27,11 @@ config:
     type: string
     description: API 网关地址；通常无需修改
     default: https://open-api.music.163.com
+  OutputMode:
+    type: string
+    description: 音频发送模式：file 或 voice
+    default: file
+  AudioFormat:
+    type: string
+    description: 文件格式：mp3、wav 或 flac
+    default: mp3
